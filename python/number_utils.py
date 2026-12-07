@@ -22,7 +22,12 @@ def is_prime(n):
             return False
     return True
 
+def is_even(n):
+    """Check if a number is even."""
+    return n % 2 == 0
+
 if __name__ == "__main__":
     # Example usage
     print(f"Factorial of 5: {factorial(5)}")
     print(f"Is 17 prime? {is_prime(17)}")
+    print(f"Is 10 even? {is_even(10)}")
