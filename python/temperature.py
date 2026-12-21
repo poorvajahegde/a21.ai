@@ -2,7 +2,7 @@
 """
 Temperature conversion utilities.
 
-This module provides functions to convert temperatures between Celsius and Fahrenheit.
+This module provides functions to convert temperatures between Celsius, Fahrenheit, and Kelvin.
 """
 
 def celsius_to_fahrenheit(c):
@@ -27,6 +27,17 @@ def fahrenheit_to_celsius(f):
     """
     return (f - 32) * 5/9
 
+def celsius_to_kelvin(c):
+    """Convert Celsius to Kelvin.
+
+    Args:
+        c (float): Temperature in Celsius
+
+    Returns:
+        float: Temperature in Kelvin
+    """
+    return c + 273.15
+
 
 if __name__ == "__main__":
     # Example conversions
@@ -35,3 +46,4 @@ if __name__ == "__main__":
     
     print(f"{celsius_temp}°C = {celsius_to_fahrenheit(celsius_temp)}°F")
     print(f"{fahrenheit_temp}°F = {fahrenheit_to_celsius(fahrenheit_temp)}°C")
+    print(f"{celsius_temp}°C = {celsius_to_kelvin(celsius_temp)}K")
