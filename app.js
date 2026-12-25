@@ -1,0 +1,1 @@
+function greet(name) {\n    return "Hello, " + name;\n}\n\nconsole.log(greet("a21 Brain"));

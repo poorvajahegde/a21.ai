@@ -1,19 +1,44 @@
-"""Small calculator module — added to test GitHub MCP tools against real code."""
-
-#ok
 def add(a, b):
-    """Return the sum of two numbers."""
     return a + b
 
-#bye
 def subtract(a, b):
-    """Return the difference of two numbers."""
     return a - b
 
-
 def multiply(a, b):
-    """Return the product of two numbers."""
     return a * b
 
+def divide(a, b):
+    if b == 0:
+        return "Error: Division by zero"
+    return a / b
 
-# TODO: add division, with a check for divide-by-zero
+def power(a, b):
+    return a ** b
+
+def modulus(a, b):
+    return a % b
+
+if __name__ == "__main__":
+    try:
+        num1 = float(input("Enter the first number: "))
+        num2 = float(input("Enter the second number: "))
+        operation = input("Enter the operation (+, -, *, /, ^, %): ").strip()
+
+        if operation == "+":
+            result = add(num1, num2)
+        elif operation == "-":
+            result = subtract(num1, num2)
+        elif operation == "*":
+            result = multiply(num1, num2)
+        elif operation == "/":
+            result = divide(num1, num2)
+        elif operation == "^":
+            result = power(num1, num2)
+        elif operation == "%":
+            result = modulus(num1, num2)
+        else:
+            result = "Invalid operation"
+
+        print(f"Result: {result}")
+    except ValueError:
+        print("Invalid input: Please enter numeric values.")
